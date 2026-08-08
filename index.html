@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zenith — Creative Developer & 3D Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+
+  <nav id="nav">
+    <a href="#top" class="logo"><span class="logo-mark"></span>Z3NITH</a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#contact" class="nav-cta">Let's talk</a>
+  </nav>
+
+  <main id="top">
+    <header class="hero">
+      <p class="eyebrow">Creative Developer · 3D Artist</p>
+      <h1 class="hero-title">
+        <span class="line"><span class="in">Building</span></span>
+        <span class="line"><span class="in">immersive</span></span>
+        <span class="line"><span class="in">experiences</span></span>
+      </h1>
+      <p class="sub">Turning <span class="accent">code</span> into living, three-dimensional worlds — I craft fast, tactile interfaces and realistic 3D scenes that pull people in and don't let go.</p>
+      <div class="hero-links">
+        <a href="#work" class="btn btn-primary">See the work</a>
+        <a href="#contact" class="btn-ghost">get in touch <span class="arrow">→</span></a>
+      </div>
+    </header>
+
+    <section class="section" id="work">
+      <div class="sec-head">
+        <span class="sec-index">Selected work</span>
+        <h2 class="sec-title">Selected <em>work</em></h2>
+      </div>
+      <div class="projects">
+        <a class="project" href="#work">
+          <span class="project-image" style="padding:0;margin:0;display:block"><canvas class="thumb" data-scene="orb"></canvas></span>
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag">React Three Fiber</span>
+              <span class="tag">GLSL</span>
+              <span class="tag">GSAP</span>
+            </div>
+            <h3 class="project-title"><span>Neural Orb</span><span class="idx">/01</span> <span class="arrow">↗</span></h3>
+            <p class="project-desc">Real-time particle sphere driven by a neural net — 60fps shaders on a mid-range phone.</p>
+          </div>
+        </a>
+        <a class="project" href="#work">
+          <span class="project-image" style="padding:0;margin:0;display:block"><canvas class="thumb" data-scene="gem"></canvas></span>
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag">WebGL</span>
+              <span class="tag">PBR</span>
+              <span class="tag">IBL</span>
+            </div>
+            <h3 class="project-title"><span>Obsidian</span><span class="idx">/02</span> <span class="arrow">↗</span></h3>
+            <p class="project-desc">Physically-based gem rendering with image-based lighting and real-time reflections.</p>
+          </div>
+        </a>
+        <a class="project" href="#work">
+          <span class="project-image" style="padding:0;margin:0;display:block"><canvas class="thumb" data-thumb-type="terrain"></canvas></span>
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag">Three.js</span>
+              <span class="tag">Perlin</span>
+              <span class="tag">MeshTerrain</span>
+            </div>
+            <h3 class="project-title"><span>Terrain Generator</span><span class="idx">/03</span> <span class="arrow">↗</span></h3>
+            <p class="project-desc">Procedural volcanic terrain generator with editable noise layers, built for a game studio pitch.</p>
+          </div>
+        </a>
+        <a class="project" href="#work">
+          <span class="project-image" style="padding:0;margin:0;display:block"><canvas class="thumb" data-thumb-type="wave"></canvas></span>
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag">GSAP</span>
+              <span class="tag">Framer Motion</span>
+              <span class="tag">Design</span>
+            </div>
+            <h3 class="project-title"><span>Pulse</span><span class="idx">/04</span> <span class="arrow">↗</span></h3>
+            <p class="project-desc">Site-wide motion system for a music platform — springs, smooth scroll, staggered reveals.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="sec-head">
+        <span class="sec-index">Under the hood</span>
+        <h2 class="sec-title">Under the <em>hood</em></h2>
+      </div>
+      <div class="about">
+        <div class="about-text">
+          <p>Hi, I'm <strong>Zen</strong> — a developer who crossed the floor to stand on the 3D side of the fence. For the last 6 years I've built interactive worlds for studios, startups and bands.</p>
+          <p>The work in my portfolio isn't render-farm screenshots. Every project ships as a live, navigable experience — I care as much about a butter-smooth 60fps as I do about a beautiful frame.</p>
+          <div class="code-card">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <pre><span class="c">// my daily stack</span>
+<span class="k">const</span> stack = <span class="f">await</span> platform.<span class="f">detect</span>({
+  render:   [<span class="s">'three'</span>, <span class="s">'r3f'</span>, <span class="s">'webgl'</span>],
+  motion:   [<span class="s">'gsap'</span>, <span class="s">'framer'</span>],
+  craft:    [<span class="s">'glsl'</span>, <span class="s">'blender'</span>, <span class="s">'design'</span>]
+});
+
+<span class="k">while</span> (<span class="f">true</span>) {
+  <span class="f">create</span>().something.people.<span class="f">remember</span>();
+}</pre>
+          </div>
+        </div>
+        <div class="skills">
+          <div class="skill-row">
+            <div class="skill-name"><span>Three.js / R3F</span><span>95%</span></div>
+            <div class="skill-bar"><span data-w="0.95"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-name"><span>GLSL Shaders</span><span>88%</span></div>
+            <div class="skill-bar"><span data-w="0.88"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-name"><span>GSAP Motion</span><span>92%</span></div>
+            <div class="skill-bar"><span data-w="0.92"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-name"><span>PBR Materials</span><span>85%</span></div>
+            <div class="skill-bar"><span data-w="0.85"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-name"><span>UI Engineering</span><span>90%</span></div>
+            <div class="skill-bar"><span data-w="0.9"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" style="padding-bottom:6rem">
+      <div class="sec-head">
+        <span class="sec-index">Let's build</span>
+        <h2 class="sec-title">Let's build <em>something</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="lead">Have a project that deserves to feel alive? Tell me about it — I usually reply within 24 hours.</p>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:hello@z3nith.dev"><span>Email</span><span class="meta">hello@z3nith.dev</span></a>
+            <a class="contact-link" href="#contact"><span>Instagram</span><span class="meta">@z3nith.art</span></a>
+            <a class="contact-link" href="#contact"><span>Dribbble</span><span class="meta">dribbble.com/z3nith</span></a>
+            <a class="contact-link" href="#contact"><span>GitHub</span><span class="meta">github.com/z3nith</span></a>
+          </div>
+        </div>
+        <form id="contactForm" class="reveal d1">
+          <div class="field">
+            <input type="text" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <input type="email" name="email" placeholder="you@email.com" required>
+          </div>
+          <div class="field">
+            <textarea name="message" placeholder="Tell me about your project…" required></textarea>
+          </div>
+          <button type="submit" class="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Z3NITH — Designed & built in the browser.</p>
+    <p class="mono">/\ your cursor found something</p>
+  </footer>
+
+  <div id="toast" role="status">Message sent — talk soon.</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
